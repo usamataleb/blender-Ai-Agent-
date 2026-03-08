@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "blender_ai_agent"
+version = "1.0.0"
+name = "Blender AI Agent"
+tagline = "Generate 3D models using AI (Ollama, OpenAI, Anthropic)"
+maintainer = "Usama Taleb"
+type = "add-on"
+blender_version_min = "4.2.0"
+
+[permissions]
+network = "Connects to Ollama (local) or cloud AI APIs to generate code"
